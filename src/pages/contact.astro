@@ -14,11 +14,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       <p>If you'd like to dip your toes in, <a href="https://calendly.com/elfgirltalia" target="_blank" rel="noopener noreferrer">book a call with me</a>.</p>
     </section>
 
-    <section class="contact-form">
-      <div class="typeform-embed">
-        <div data-tf-live="01KGNGX5YG1DF0Y7BKXXDBQ5GZ"></div>
-        <script is:inline src="//embed.typeform.com/next/embed.js"></script>
-      </div>
+    <section class="email-section">
+      <p class="email-heading">Help me want you.</p>
+      <p>A good first email helps me say yes. Write to <a href="mailto:taliasroom@protonmail.com">taliasroom@protonmail.com</a>:</p>
+      <ul>
+        <li><strong>What you're thinking:</strong> the date you have in mind, rough timing, and where</li>
+        <li><strong>A bit about yourself:</strong> who you are and what makes you interesting</li>
+        <li><strong>Read through my site first</strong> so you're already familiar with my rates and policies</li>
+      </ul>
     </section>
   </article>
 </BaseLayout>
@@ -84,38 +87,68 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     opacity: 0.7;
   }
 
-  .contact-form {
-    margin-top: 2rem;
-    width: 100%;
+  .email-section {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+    border-left: 3px solid var(--color-accent);
   }
 
-  .typeform-embed {
-    min-height: 600px;
-    width: 100%;
+  .email-heading {
+    font-size: 1.4rem;
+    color: var(--color-accent);
+    margin-bottom: 1rem;
+    font-style: italic;
   }
 
-  .footer-image {
-    width: 100%;
-    height: 60vh;
-    min-height: 400px;
-    overflow: hidden;
+  .email-section p {
+    line-height: 1.7;
+    font-size: 1.1rem;
+    color: var(--color-text);
+    margin-bottom: 1rem;
   }
 
-  .footer-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-    display: block;
+  .email-section a {
+    color: var(--color-accent) !important;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .email-section a:hover {
+    color: var(--color-accent-hover) !important;
+  }
+
+  .email-section ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+  }
+
+  .email-section li {
+    padding: 0.5rem 0 0.5rem 1.5rem;
+    position: relative;
+    line-height: 1.7;
+    color: var(--color-text);
+  }
+
+  .email-section li::before {
+    content: "•";
+    position: absolute;
+    left: 0.25rem;
+    color: var(--color-accent);
+    font-weight: bold;
+  }
+
+  .email-section strong {
+    color: var(--color-accent);
+    font-weight: 400;
   }
 
   @media (max-width: 768px) {
     .contact {
       padding: 2rem 1.5rem;
-    }
-
-    .typeform-embed {
-      min-height: 500px;
     }
 
     .contact-intro p {
@@ -124,6 +157,19 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
     .calendly-section p {
       font-size: 1.1rem;
+    }
+
+    .email-section {
+      padding: 1.5rem;
+    }
+
+    .email-heading {
+      font-size: 1.25rem;
+    }
+
+    .email-section p,
+    .email-section li {
+      font-size: 1rem;
     }
   }
 </style>
