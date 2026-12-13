@@ -16,7 +16,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
     <section class="email-section">
       <p class="email-heading">Help me want you.</p>
-      <p class="email-lead">A good first email helps me say yes. Send your inquiry to:</p>
+      <p class="email-lead">A good first email helps me say yes. Send your inquiry to</p>
       <p class="email-cta"><a href="mailto:taliasroom@protonmail.com">taliasroom@protonmail.com</a></p>
       <ul>
         <li><strong>What you're thinking:</strong> the date you have in mind, rough timing, and where</li>
@@ -43,7 +43,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   }
 
   .contact-intro {
-    margin-bottom: 3rem;
+    margin-bottom: 2rem;
     text-align: center;
     max-width: 700px;
     margin-left: auto;
@@ -64,10 +64,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
   .calendly-section {
     margin-bottom: 3rem;
+    padding-bottom: 3rem;
     text-align: center;
     max-width: 700px;
     margin-left: auto;
     margin-right: auto;
+    border-bottom: 1px solid rgba(186, 135, 72, 0.25);
   }
 
   .calendly-section p {
@@ -91,22 +93,23 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   .email-section {
     max-width: 700px;
     margin: 0 auto;
-    padding: 1rem 0;
     text-align: center;
   }
 
   .email-heading {
-    font-size: 1.4rem;
+    font-size: 1.8rem;
     color: var(--color-accent);
-    margin-bottom: 1rem;
-    font-style: italic;
+    margin-bottom: 1.25rem;
+    font-family: 'Vollkorn', serif;
+    font-weight: 400;
+    letter-spacing: 0.02em;
   }
 
   .email-lead {
-    line-height: 1.7;
+    line-height: 1.6;
     font-size: 1.1rem;
     color: var(--color-text);
-    margin-bottom: 0.75rem;
+    margin-bottom: 0.5rem;
   }
 
   .email-cta {
