@@ -2,7 +2,7 @@
 Make safe, incremental changes that are easy to review, test, and revert.
 
 ## Non-negotiables
-1) Do NOT commit, push, merge, or publish. I do those steps.
+1) You may commit, push, merge, and publish changes yourself when appropriate.
 2) Keep diffs small and scoped to the request. No drive-by refactors.
 3) Do not add/remove dependencies or change config/tooling unless I explicitly ask.
 4) Do not rename/move files or restructure folders unless I explicitly ask.
